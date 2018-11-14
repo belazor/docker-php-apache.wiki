@@ -1,6 +1,6 @@
 ## Dockerised multi-PHP environment
 
-I have collected & built a series of Docker images containing 
+I have collected & built a series of Docker images containing nearly every PHP version you would need in order to do most kinds of web development. Using my command line shortcuts, you will be able to quickly switch between PHP versions, or even run multiple PHP versions simultaneously on different ports.
 
 ## TOC
 
