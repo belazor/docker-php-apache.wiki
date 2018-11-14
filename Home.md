@@ -1,7 +1,7 @@
 ## TOC
 
 * [[1. Installation|1. Installation]]
-  * [[1.2 OSX|1.2-OSX]]
+  * [[1.2 macOS|1.2-macOS]]
 * [[2. Usage|2. Usage]]
 
 ## Thanks to
