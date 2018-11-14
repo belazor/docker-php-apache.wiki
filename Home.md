@@ -4,7 +4,7 @@ I have collected & built a series of Docker images containing nearly every PHP v
 
 Using my command line shortcuts, you will be able to quickly switch between PHP versions, or even run multiple PHP versions simultaneously on different ports.
 
-## TOC
+## Table of Contents
 
 * [[1. Installation|1. Installation]]
 * [[2. Usage|2. Usage]]
