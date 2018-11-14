@@ -1,7 +1,8 @@
 ## TOC
 
 * [[1. Installation|1. Installation]]
-  * [[1.2 macOS|1.2-macOS]]
+  * [[1.1 macOS|1.1-macOS]]
+  * [[1.2 Linux|1.1-Linux]]
 * [[2. Usage|2. Usage]]
 
 ## Thanks to
